@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment / credentials
+.env
+.env.local
+*.env
+
+# Logs
+*.log
+backend/server-start*.log
+
+# Build output
+dist/
+build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
