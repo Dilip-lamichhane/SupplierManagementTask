@@ -105,8 +105,8 @@ Open **two terminals** from the project root:
 ```bash
 cd backend
 npm run dev
-# API listens on http://localhost:3001
-# GET http://localhost:3001/health  →  { "status": "ok" }
+# API listens on http://localhost:5000
+# GET http://localhost:5000/health  →  { "status": "ok" }
 ```
 
 **Terminal 2 — Frontend**
@@ -145,7 +145,7 @@ npm test
 
 ## API Reference
 
-Base URL: `http://localhost:3001/api`
+Base URL: `http://localhost:5000/api`
 
 | Method | Path | Auth Header | Description |
 |--------|------|-------------|-------------|
