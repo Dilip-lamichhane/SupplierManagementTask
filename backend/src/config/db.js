@@ -8,6 +8,8 @@ async function connectDB() {
 
   await mongoose.connect(uri, {
     serverSelectionTimeoutMS: 8000,
+    tls: true,
+    tlsAllowInvalidCertificates: process.env.NODE_ENV !== "production",
   });
 
   mongoose.connection.on("error", (err) => console.error("MongoDB connection error:", err));
